@@ -23,4 +23,3 @@ c = pattern.fullmatch(string)
 print("search: ", a)
 print("findall: ", b)
 print("fullmatch: ", c)
-
